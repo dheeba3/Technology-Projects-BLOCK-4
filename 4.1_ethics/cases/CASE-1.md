@@ -19,3 +19,12 @@ BrightHire must decide whether to:
 - Or adopt an entirely different approach
 
 Stakeholders include applicants, HR staff, senior leadership, the technical vendor, and society at large given the wider debate about AI fairness.
+
+GROUP ALI AND CRISTINA
+•	R1 — Indirect discrimination: Temporarily suspend the AI screening system to prevent further unfair treatment of older applicants.
+•	R2 — Biased training data: Retrain the AI model using diverse and representative data to reduce historical bias.
+•	R3 — Lack of human oversight: Introduce manual review of AI recruitment decisions to ensure candidates are assessed fairly.
+•	R4 — Lack of transparency: Explain the recruitment process to applicants and provide an appeal mechanism.
+•	R5 — Legal compliance: Conduct regular bias audits to identify potential discrimination and support compliance with the Equality Act 2010.
+•	R6 — Unfair rejection: Review previously rejected applications to give affected candidates a fair opportunity.
+<img width="468" height="554" alt="image" src="https://github.com/user-attachments/assets/b8a18bcc-4683-45da-9568-84357abc6f03" />
