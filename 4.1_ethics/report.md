@@ -82,3 +82,5 @@ Our team worked collaboratively to identify the legal, ethical and social issues
 
 ---
 
+<img width="5712" height="4284" alt="IMG_9562" src="https://github.com/user-attachments/assets/eaae8417-70a8-4a77-a2f0-974c377cd438" />
+<img width="5712" height="4284" alt="IMG_9561" src="https://github.com/user-attachments/assets/de5a89d1-55e2-48d7-bb7e-8b7367759c9c" />
