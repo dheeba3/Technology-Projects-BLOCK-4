@@ -2,10 +2,10 @@ Group Report — Industry Case Analysis
 
 0) Group & Roles
 
-* Group members: Ali and Cristina
+* Group members: Ali, Cristina Nanacy
 * Roles (first half → second half):
     * Research Lead: Ali → Cristina
-    * Discussion Lead: Cristina → Ali
+    * Discussion Lead: Cristina → Ali and Nancy
     * Scribe & Synthesiser: Ali → Cristina
 
 1) Case Summary (≤150 words)
