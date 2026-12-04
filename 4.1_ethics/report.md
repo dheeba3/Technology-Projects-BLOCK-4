@@ -201,3 +201,7 @@ References
     https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/
 5. European Court of Human Rights (2017). Bărbulescu v. Romania.
     https://hudoc.echr.coe.int/?i=001-177082
+
+   Case-3.md
+
+   
