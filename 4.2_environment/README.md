@@ -113,4 +113,3 @@ YouTube should expand carbon-aware scheduling for non-urgent computing tasks, su
 - QoE: Quality of Experience for users.
 - CO2e: Carbon dioxide equivalent.
 
-Before submitting: Verify the numerical figures and links against the original reports. Remove the question prompts and this note if submitting the final report in the teacher's template.
